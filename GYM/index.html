@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STAMINA FITNESS CENTRE - Transform Your Body Today</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="100">
+    <!-- Navigation Bar with Small Logo -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top navbar-premium">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <div class="logo-wrapper">
+                    <img src="/images/logo.jpg" alt="STAMINA LOGO" class="logo-img me-2">
+                </div>
+                <span class="brand-text">STAMINA</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-3">
+                    <li class="nav-item"><a class="nav-link active" href="#home">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">ABOUT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#why-join">WHY JOIN</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#plan">PLANS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#coaches">COACHES</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#visit">CONTACT</a></li>
+                    <li class="nav-item">
+                        <button class="btn btn-register" data-bs-toggle="modal" data-bs-target="#signupModal">REGISTER</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-background">
+            <img src="/images/GG1.jpg" alt="Fitness Member Training" class="hero-bg-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container-fluid h-100">
+            <div class="row g-0 align-items-center h-100">
+                <div class="col-lg-6 hero-content-wrapper">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Start Your Transformation</h1>
+                        <p class="hero-subtitle">Join STAMINA FITNESS CENTRE where champions are made. Premium equipment, expert coaching, and a supportive community dedicated to your success.</p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <button class="hero-btn btn-primary" onclick="document.getElementById('auth-section').scrollIntoView({behavior: 'smooth'})">JOIN NOW</button>
+                            <button class="hero-btn btn-secondary" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">LEARN MORE</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">ABOUT STAMINA FITNESS</h2>
+            </div>
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="/images/G2.jpg" alt="Modern Gym Facilities" class="img-fluid rounded-4 shadow-lg">
+                </div>
+                <div class="col-lg-6 ps-lg-4">
+                    <p class="lead hero-subtitle-light">Stamina Fitness Center provides world-class training and conditioning for members committed to transforming their bodies with personalized programs based on individual fitness needs.</p>
+                    <h5 class="mt-4 mb-3 fw-bold section-highlight">What We Offer:</h5>
+                    <div class="feature-box mb-3">
+                        <div class="d-flex align-items-center">
+                            <span class="badge bg-warning text-dark me-3 p-2">24/7</span>
+                            <span class="fw-bold section-highlight">24/7 Support</span>
+                        </div>
+                    </div>
+                    <div class="feature-box mb-3">
+                        <div class="d-flex align-items-center">
+                            <span class="badge bg-warning text-dark me-3 p-2">1:1</span>
+                            <span class="fw-bold section-highlight">Personal Coaching</span>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <div class="d-flex align-items-center">
+                            <span class="badge bg-warning text-dark me-3 p-2">✓</span>
+                            <span class="fw-bold section-highlight">Nutrition Plan Guide</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Join Section -->
+    <section id="why-join" class="why-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">WHY JOIN US</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="why-card">
+                        <div class="why-card-icon">💪</div>
+                        <h5 class="card-title mb-3">Modern Equipment</h5>
+                        <p class="card-text">State-of-the-art machines and free weights for all fitness levels and training styles.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="why-card">
+                        <div class="why-card-icon">👨‍🏫</div>
+                        <h5 class="card-title mb-3">Expert Trainers</h5>
+                        <p class="card-text">Certified and experienced coaches ready to guide you on your fitness journey.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="why-card">
+                        <div class="why-card-icon">🤝</div>
+                        <h5 class="card-title mb-3">Community</h5>
+                        <p class="card-text">Join a diverse community of fitness enthusiasts committed to their goals.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="why-card">
+                        <div class="why-card-icon">📅</div>
+                        <h5 class="card-title mb-3">Flexible Plans</h5>
+                        <p class="card-text">Various membership plans that fit your schedule and budget perfectly.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="why-card">
+                        <div class="why-card-icon">✨</div>
+                        <h5 class="card-title mb-3">Clean & Safe</h5>
+                        <p class="card-text">Hygienic facilities maintained to the highest standards for your wellbeing.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="why-card">
+                        <div class="why-card-icon">🎯</div>
+                        <h5 class="card-title mb-3">Results Guaranteed</h5>
+                        <p class="card-text">Proven programs and personal attention to achieve your fitness goals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plans Section - Updated with Black & Yellow Colors -->
+    <section id="plan" class="plan-section py-5">
+        <div class="plan-bg-shape"></div>
+        <div class="container position-relative" style="z-index: 2;">
+            <div class="plan-header">
+                <div class="plan-title-wrapper">
+                    <h2 class="plan-main-title">Our Plan:</h2>
+                    <p class="plan-heading">JOIN OUR MEMBERSHIP</p>
+                </div>
+            </div>
+            
+            <div class="plans-grid">
+                <div class="plan-item">
+                    <div class="plan-box annual-plan">
+                        <div class="plan-icon">🏅</div>
+                        <h5 class="plan-duration">Annual</h5>
+                        <p class="plan-type">Membership</p>
+                    </div>
+                </div>
+
+                <div class="plan-item">
+                    <div class="plan-box weekly-plan">
+                        <div class="plan-numbers">7</div>
+                        <h5 class="plan-duration">Days</h5>
+                        <p class="plan-type">Weekly Rate</p>
+                    </div>
+                </div>
+
+                <div class="plan-item">
+                    <div class="plan-box monthly-plan">
+                        <div class="plan-icon">📅</div>
+                        <h5 class="plan-duration">1 Month</h5>
+                        <p class="plan-type">Monthly Rate</p>
+                    </div>
+                </div>
+
+                <div class="plan-item">
+                    <div class="plan-box biannual-plan">
+                        <div class="plan-numbers">6</div>
+                        <h5 class="plan-duration">Months</h5>
+                        <p class="plan-type">Biannual Rate</p>
+                    </div>
+                </div>
+
+                <div class="plan-item">
+                    <div class="plan-box premium-plan">
+                        <div class="plan-icon">👑</div>
+                        <h5 class="plan-duration">1 Year</h5>
+                        <p class="plan-type">Annual Rate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coaches Section -->
+    <section id="coaches" class="coaches-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">OUR COACHES</h2>
+                <p class="hero-subtitle-light">Meet our expert fitness professionals</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="coach-card">
+                        <div class="coach-image">
+                            <img src="/images/c1.jpg" alt="Coach John">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Coach John</h5>
+                            <p class="card-text text-warning small">Strength & Conditioning</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="coach-card">
+                        <div class="coach-image">
+                            <img src="/images/c2.jpg" alt="Coach Marcus">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Coach Marcus</h5>
+                            <p class="card-text text-warning small">Personal Training</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="coach-card">
+                        <div class="coach-image">
+                            <img src="/images/c3.jpg" alt="Coach Alex">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Coach Alex</h5>
+                            <p class="card-text text-warning small">Fitness Coaching</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="coach-card">
+                        <div class="coach-image">
+                            <img src="/images/c4.jpg" alt="Coach David">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Coach David</h5>
+                            <p class="card-text text-warning small">Bodybuilding Expert</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit Section -->
+    <section id="visit" class="visit-section">
+        <div class="visit-background">
+            <img src="/images/GG3.jpg" alt="Gym Location" class="visit-bg-image">
+            <div class="visit-overlay"></div>
+        </div>
+        <div class="container-fluid h-100">
+            <div class="row g-0 align-items-center h-100">
+                <div class="col-lg-6 visit-content-wrapper">
+                    <div class="visit-content">
+                        <h2 class="visit-title">VISIT OUR GYM</h2>
+                        <div class="contact-info mb-4">
+                            <h5 class="text-warning mb-3 fw-bold">ADDRESS</h5>
+                            <p class="fw-bold section-highlight">12TH ST, GENERAL MATHA VILLAMOR AIR BASE</p>
+                            <p class="visit-subtitle">PASAY CITY, PHILIPPINES</p>
+                        </div>
+                        <div class="contact-info mb-4">
+                            <h5 class="text-warning mb-3 fw-bold">EMAIL</h5>
+                            <p class="fw-bold section-highlight">fitnesstoursbd@gmail.com</p>
+                        </div>
+                        <div class="contact-info mb-4">
+                            <h5 class="text-warning mb-3 fw-bold">PHONE</h5>
+                            <p class="fw-bold section-highlight">+63 925 0417050</p>
+                        </div>
+                        <div class="contact-info">
+                            <h5 class="text-warning mb-3 fw-bold">FOLLOW US</h5>
+                            <div class="d-flex gap-3">
+                                <a href="#" class="social-link">Facebook</a>
+                                <a href="#" class="social-link">Instagram</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Auth Section -->
+    <section id="auth-section" class="auth-section py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <img src="/images/GG4.jpg" alt="Join Our Gym" class="img-fluid rounded-4 shadow-lg">
+                </div>
+                <div class="col-lg-6">
+                    <div class="auth-content">
+                        <h2 class="auth-title mb-4">Ready to Transform?</h2>
+                        <p class="auth-subtitle mb-5">Join thousands of members achieving their fitness goals at STAMINA FITNESS CENTRE. Create an account or sign in to get started.</p>
+                        <div class="d-flex gap-3 flex-column flex-sm-row">
+                            <button class="btn btn-auth btn-primary-auth" data-bs-toggle="modal" data-bs-target="#signupModal">
+                                <span class="btn-icon">+</span> Sign Up
+                            </button>
+                            <button class="btn btn-auth btn-secondary-auth" data-bs-toggle="modal" data-bs-target="#signinModal">
+                                <span class="btn-icon">→</span> Log In
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sign Up Modal -->
+    <div class="modal fade" id="signupModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-professional">
+                <div class="modal-header border-warning">
+                    <h5 class="modal-title text-warning fw-bold">CREATE ACCOUNT</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="signupForm">
+                        <div class="mb-3">
+                            <label for="signupName" class="form-label fw-bold">Full Name</label>
+                            <input type="text" class="form-control form-control-pro" id="signupName" name="name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="signupEmail" class="form-label fw-bold">Email</label>
+                            <input type="email" class="form-control form-control-pro" id="signupEmail" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="signupPassword" class="form-label fw-bold">Password</label>
+                            <input type="password" class="form-control form-control-pro" id="signupPassword" name="password" placeholder="Min. 8 characters" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="signupPhone" class="form-label fw-bold">Phone Number</label>
+                            <input type="tel" class="form-control form-control-pro" id="signupPhone" name="phone" placeholder="+1 (555) 000-0000" required>
+                        </div>
+                        <button type="submit" class="btn btn-warning w-100 fw-bold text-dark btn-lg">CREATE ACCOUNT</button>
+                    </form>
+                    <p class="text-center mt-3 hero-subtitle-light small">Already have an account? <a href="#" class="text-warning fw-bold" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#signinModal">Sign In</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign In Modal -->
+    <div class="modal fade" id="signinModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-professional">
+                <div class="modal-header border-warning">
+                    <h5 class="modal-title text-warning fw-bold">SIGN IN</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="signinForm">
+                        <div class="mb-3">
+                            <label for="signinEmail" class="form-label fw-bold">Email</label>
+                            <input type="email" class="form-control form-control-pro" id="signinEmail" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="signinPassword" class="form-label fw-bold">Password</label>
+                            <input type="password" class="form-control form-control-pro" id="signinPassword" name="password" placeholder="Enter your password" required>
+                        </div>
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="checkbox" id="rememberMe" name="remember">
+                            <label class="form-check-label" for="rememberMe">Remember me</label>
+                        </div>
+                        <button type="submit" class="btn btn-warning w-100 fw-bold text-dark btn-lg">SIGN IN</button>
+                    </form>
+                    <p class="text-center mt-3 hero-subtitle-light small">Don't have an account? <a href="#" class="text-warning fw-bold" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#signupModal">Sign Up</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STAMINA FITNESS - Member Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dashboard-body">
+    <div class="dashboard-container">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-wrapper">
+                    <img src="/images/logo.jpg" alt="STAMINA">
+                </div>
+                <h5>STAMINA</h5>
+                <p>FITNESS CENTRE</p>
+            </div>
+
+            <div class="profile-card">
+                <div class="avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <h6>Member Name</h6>
+                <p>member@stamina.com</p>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-link active" onclick="showPage('dashboard'); return false;">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-link" onclick="showPage('profile'); return false;">
+                    <i class="fas fa-user-circle"></i>
+                    <span>Profile</span>
+                </a>
+                <a href="#" class="nav-link" onclick="showPage('tracking'); return false;">
+                    <i class="fas fa-heart"></i>
+                    <span>Tracking</span>
+                </a>
+                <a href="#" class="nav-link" onclick="showPage('goals'); return false;">
+                    <i class="fas fa-trophy"></i>
+                    <span>Goals</span>
+                </a>
+                <a href="#" class="nav-link" onclick="showPage('booking'); return false;">
+                    <i class="fas fa-calendar"></i>
+                    <span>Booking</span>
+                </a>
+                <a href="#" class="nav-link" onclick="showPage('subscription'); return false;">
+                    <i class="fas fa-credit-card"></i>
+                    <span>Subscription</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="logout-btn" onclick="handleLogout(); return false;">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <!-- DASHBOARD PAGE -->
+            <div id="dashboard-page" class="page-content active">
+                <div class="page-header">
+                    <i class="fas fa-dumbbell header-icon"></i>
+                    <h1>STAMINA FITNESS</h1>
+                </div>
+
+                <div class="welcome-card">
+                    <h3>Welcome Back, Member</h3>
+                    <p>You're doing great! Keep up with your fitness goals. Your next session is coming up soon.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <p class="stat-label">Sessions This Month</p>
+                        <div class="stat-circle">
+                            <span class="stat-value">8</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <p class="stat-label">Progress</p>
+                        <div class="stat-circle">
+                            <span class="stat-value">84%</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <p class="stat-label">Calories Burned</p>
+                        <div class="stat-circle">
+                            <span class="stat-value">1.2K</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Recent Coaches</h4>
+                        <div class="list-items">
+                            <div class="list-item">
+                                <div class="item-avatar">J</div>
+                                <p class="item-name">Juan Dela Cruz</p>
+                            </div>
+                            <div class="list-item">
+                                <div class="item-avatar">P</div>
+                                <p class="item-name">Peter Johnson</p>
+                            </div>
+                            <div class="list-item">
+                                <div class="item-avatar">M</div>
+                                <p class="item-name">Maria Garcia</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <h4>Upcoming Sessions</h4>
+                        <div class="list-items">
+                            <div class="list-item">
+                                <div class="item-avatar">P</div>
+                                <div>
+                                    <p class="item-name">Strength Training</p>
+                                    <p class="item-date">12/9 - 10:00 AM</p>
+                                </div>
+                            </div>
+                            <div class="list-item">
+                                <div class="item-avatar">C</div>
+                                <div>
+                                    <p class="item-name">Cardio Session</p>
+                                    <p class="item-date">12/11 - 3:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROFILE PAGE -->
+            <div id="profile-page" class="page-content">
+                <div class="page-header">
+                    <i class="fas fa-dumbbell header-icon"></i>
+                    <h1>STAMINA FITNESS</h1>
+                </div>
+
+                <h2 class="section-title">My Profile</h2>
+
+                <div class="profile-grid">
+                    <div class="profile-card-large">
+                        <div class="profile-avatar-large">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <button class="btn btn-secondary" onclick="openModal('edit-profile-modal')">Update Profile</button>
+                        <div class="profile-info">
+                            <div class="info-row">
+                                <span class="label">Username:</span>
+                                <span class="value">MemberName</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="label">Contact:</span>
+                                <span class="value">09123456789</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="label">Email:</span>
+                                <span class="value">member@stamina.com</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="label">Member Since:</span>
+                                <span class="value">January 2024</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-card">
+                        <h4>Change Password</h4>
+                        <form onsubmit="handlePasswordChange(event)">
+                            <div class="form-group">
+                                <label class="form-label">Current Password</label>
+                                <input type="password" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">New Password</label>
+                                <input type="password" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Confirm Password</label>
+                                <input type="password" class="form-input" required>
+                            </div>
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">Change Password</button>
+                                <button type="reset" class="btn btn-secondary">Clear</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TRACKING PAGE -->
+            <div id="tracking-page" class="page-content">
+                <div class="page-header">
+                    <i class="fas fa-dumbbell header-icon"></i>
+                    <h1>STAMINA FITNESS</h1>
+                </div>
+
+                <h2 class="section-title">Workout Tracking</h2>
+
+                <button class="btn btn-primary mb-20" onclick="openModal('add-tracking-modal')">
+                    <i class="fas fa-plus"></i> Log Workout
+                </button>
+
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Activity</th>
+                                <th>Weight/Reps</th>
+                                <th>Sets</th>
+                                <th>Date</th>
+                                <th>Duration</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Bench Press</td>
+                                <td>80 kg</td>
+                                <td>3 x 8</td>
+                                <td>2024-01-15</td>
+                                <td>30 min</td>
+                                <td><button class="btn btn-sm btn-secondary" onclick="openModal('edit-tracking-modal')">Edit</button></td>
+                            </tr>
+                            <tr>
+                                <td>Running</td>
+                                <td>5 km</td>
+                                <td>1 x 1</td>
+                                <td>2024-01-16</td>
+                                <td>45 min</td>
+                                <td><button class="btn btn-sm btn-secondary" onclick="openModal('edit-tracking-modal')">Edit</button></td>
+                            </tr>
+                            <tr>
+                                <td>Deadlifts</td>
+                                <td>120 kg</td>
+                                <td>3 x 6</td>
+                                <td>2024-01-17</td>
+                                <td>40 min</td>
+                                <td><button class="btn btn-sm btn-secondary" onclick="openModal('edit-tracking-modal')">Edit</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- GOALS PAGE -->
+            <div id="goals-page" class="page-content">
+                <div class="page-header">
+                    <i class="fas fa-dumbbell header-icon"></i>
+                    <h1>STAMINA FITNESS</h1>
+                </div>
+
+                <h2 class="section-title">My Goals</h2>
+
+                <button class="btn btn-primary mb-20" onclick="openModal('add-goal-modal')">
+                    <i class="fas fa-plus"></i> Set New Goal
+                </button>
+
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Goal Name</th>
+                                <th>Progress</th>
+                                <th>Start Date</th>
+                                <th>Target Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Lose 5kg</td>
+                                <td>40%</td>
+                                <td>2024-01-01</td>
+                                <td>2024-02-28</td>
+                                <td><span class="badge badge-warning">In Progress</span></td>
+                                <td><button class="btn btn-sm btn-secondary" onclick="openModal('edit-goal-modal')">Edit</button></td>
+                            </tr>
+                            <tr>
+                                <td>50k Steps</td>
+                                <td>85%</td>
+                                <td>2024-01-01</td>
+                                <td>2024-01-31</td>
+                                <td><span class="badge badge-success">Completed</span></td>
+                                <td><button class="btn btn-sm btn-secondary" onclick="openModal('edit-goal-modal')">Edit</button></td>
+                            </tr>
+                            <tr>
+                                <td>Double My Strength</td>
+                                <td>60%</td>
+                                <td>2024-01-01</td>
+                                <td>2024-06-30</td>
+                                <td><span class="badge badge-warning">In Progress</span></td>
+                                <td><button class="btn btn-sm btn-secondary" onclick="openModal('edit-goal-modal')">Edit</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- BOOKING PAGE -->
+            <div id="booking-page" class="page-content">
+                <div class="page-header">
+                    <i class="fas fa-dumbbell header-icon"></i>
+                    <h1>STAMINA FITNESS</h1>
+                </div>
+
+                <h2 class="section-title">Book Your Session</h2>
+
+                <div class="coaches-grid">
+                    <div class="coach-card">
+                        <div class="coach-avatar-large">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <h5>Ahmed Aziz</h5>
+                        <div class="coach-details">
+                            <p><strong>Specialty:</strong> Strength Training</p>
+                            <p><strong>Age:</strong> 28 years</p>
+                            <p><strong>Experience:</strong> 6 years</p>
+                        </div>
+                        <button class="btn btn-primary" onclick="openModal('booking-modal')">Book Session</button>
+                    </div>
+
+                    <div class="coach-card">
+                        <div class="coach-avatar-large">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <h5>Maria Garcia</h5>
+                        <div class="coach-details">
+                            <p><strong>Specialty:</strong> Cardio & Endurance</p>
+                            <p><strong>Age:</strong> 26 years</p>
+                            <p><strong>Experience:</strong> 5 years</p>
+                        </div>
+                        <button class="btn btn-primary" onclick="openModal('booking-modal')">Book Session</button>
+                    </div>
+
+                    <div class="coach-card">
+                        <div class="coach-avatar-large">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <h5>David Park</h5>
+                        <div class="coach-details">
+                            <p><strong>Specialty:</strong> Flexibility & Yoga</p>
+                            <p><strong>Age:</strong> 32 years</p>
+                            <p><strong>Experience:</strong> 8 years</p>
+                        </div>
+                        <button class="btn btn-primary" onclick="openModal('booking-modal')">Book Session</button>
+                    </div>
+                </div>
+
+                <h2 class="section-title mt-30">Your Upcoming Sessions</h2>
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Coach</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Type</th>
+                                <th>Duration</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Ahmed Aziz</td>
+                                <td>2024-01-20</td>
+                                <td>09:30 AM</td>
+                                <td>Strength</td>
+                                <td>60 min</td>
+                            </tr>
+                            <tr>
+                                <td>Maria Garcia</td>
+                                <td>2024-01-22</td>
+                                <td>02:00 PM</td>
+                                <td>Cardio</td>
+                                <td>45 min</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- SUBSCRIPTION PAGE -->
+            <div id="subscription-page" class="page-content">
+                <div class="page-header">
+                    <i class="fas fa-dumbbell header-icon"></i>
+                    <h1>STAMINA FITNESS</h1>
+                </div>
+
+                <h2 class="section-title">My Subscription</h2>
+
+                <div class="plans-grid">
+                    <div class="plan-card">
+                        <h5>Basic Plan</h5>
+                        <p class="plan-price">$20/month</p>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Gym Access</li>
+                            <li><i class="fas fa-check"></i> Locker Room</li>
+                        </ul>
+                        <button class="btn btn-secondary" onclick="alert('Purchase this plan')">Choose Plan</button>
+                    </div>
+
+                    <div class="plan-card plan-card-active">
+                        <div class="badge-current">Current</div>
+                        <h5>Standard Plan</h5>
+                        <p class="plan-price">$50/3 months</p>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Gym Access</li>
+                            <li><i class="fas fa-check"></i> Locker Room</li>
+                            <li><i class="fas fa-check"></i> Personal Trainer</li>
+                        </ul>
+                        <button class="btn btn-primary" disabled>Current Plan</button>
+                    </div>
+
+                    <div class="plan-card">
+                        <h5>Premium Plan</h5>
+                        <p class="plan-price">$100/year</p>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Gym Access</li>
+                            <li><i class="fas fa-check"></i> Locker Room</li>
+                            <li><i class="fas fa-check"></i> Personal Trainer</li>
+                            <li><i class="fas fa-check"></i> Nutrition Guide</li>
+                        </ul>
+                        <button class="btn btn-secondary" onclick="alert('Upgrade to premium')">Upgrade</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- MODALS -->
+    <div id="edit-profile-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Update Profile</h3>
+                <button class="modal-close" onclick="closeModal('edit-profile-modal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form onsubmit="saveProfile(event)">
+                    <div class="form-group">
+                        <label class="form-label">Username</label>
+                        <input type="text" class="form-input" value="MemberName" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-input" value="member@stamina.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Contact Number</label>
+                        <input type="tel" class="form-input" value="09123456789" required>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Save Changes</button>
+                        <button type="button" class="btn btn-secondary" onclick="closeModal('edit-profile-modal')">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="add-tracking-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Log Workout</h3>
+                <button class="modal-close" onclick="closeModal('add-tracking-modal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form onsubmit="addTracking(event)">
+                    <div class="form-group">
+                        <label class="form-label">Activity Name</label>
+                        <input type="text" class="form-input" placeholder="e.g., Bench Press" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Weight/Reps</label>
+                        <input type="text" class="form-input" placeholder="e.g., 80 kg" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Sets x Reps</label>
+                        <input type="text" class="form-input" placeholder="e.g., 3 x 8" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Duration (minutes)</label>
+                        <input type="number" class="form-input" placeholder="30" required>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Log Workout</button>
+                        <button type="button" class="btn btn-secondary" onclick="closeModal('add-tracking-modal')">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="edit-tracking-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Edit Workout</h3>
+                <button class="modal-close" onclick="closeModal('edit-tracking-modal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form onsubmit="editTracking(event)">
+                    <div class="form-group">
+                        <label class="form-label">Activity Name</label>
+                        <input type="text" class="form-input" placeholder="e.g., Bench Press" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Weight/Reps</label>
+                        <input type="text" class="form-input" placeholder="e.g., 80 kg" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Sets x Reps</label>
+                        <input type="text" class="form-input" placeholder="e.g., 3 x 8" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Duration (minutes)</label>
+                        <input type="number" class="form-input" placeholder="30" required>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Update Workout</button>
+                        <button type="button" class="btn btn-secondary" onclick="closeModal('edit-tracking-modal')">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="add-goal-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Set New Goal</h3>
+                <button class="modal-close" onclick="closeModal('add-goal-modal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form onsubmit="addGoal(event)">
+                    <div class="form-group">
+                        <label class="form-label">Goal Name</label>
+                        <input type="text" class="form-input" placeholder="e.g., Lose 5kg" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Start Date</label>
+                        <input type="date" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Target Date</label>
+                        <input type="date" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Description</label>
+                        <textarea class="form-input" rows="3" placeholder="Describe your goal..." required></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Add Goal</button>
+                        <button type="button" class="btn btn-secondary" onclick="closeModal('add-goal-modal')">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="edit-goal-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Edit Goal</h3>
+                <button class="modal-close" onclick="closeModal('edit-goal-modal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form onsubmit="editGoal(event)">
+                    <div class="form-group">
+                        <label class="form-label">Goal Name</label>
+                        <input type="text" class="form-input" placeholder="e.g., Lose 5kg" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Target Date</label>
+                        <input type="date" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Description</label>
+                        <textarea class="form-input" rows="3" placeholder="Describe your goal..." required></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Update Goal</button>
+                        <button type="button" class="btn btn-secondary" onclick="closeModal('edit-goal-modal')">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Book Session</h3>
+                <button class="modal-close" onclick="closeModal('booking-modal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form onsubmit="bookSession(event)">
+                    <div class="form-group">
+                        <label class="form-label">Session Date</label>
+                        <input type="date" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Session Time</label>
+                        <input type="time" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Duration (minutes)</label>
+                        <select class="form-input" required>
+                            <option>30 minutes</option>
+                            <option>45 minutes</option>
+                            <option>60 minutes</option>
+                            <option>90 minutes</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Session Type</label>
+                        <select class="form-input" required>
+                            <option>Strength Training</option>
+                            <option>Cardio</option>
+                            <option>Flexibility</option>
+                            <option>HIIT</option>
+                        </select>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Book Session</button>
+                        <button type="button" class="btn btn-secondary" onclick="closeModal('booking-modal')">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
